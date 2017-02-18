@@ -1,6 +1,6 @@
 Welcome to the AWS-Arch wiki!
 
-# Ample AWS Architecture
+# Sample AWS Architecture
 
 ## Architecture Diagram
 
