@@ -18,5 +18,4 @@ Welcome to the AWS-Arch wiki!
  * User Data Storage
  * App Analytics
  * Push Notifications
-
-(Table 2 - AWS Mobile Hub )
+![AWS Mobile Hub ]( https://github.com/spkash-co-in/AWS-Arch/blob/master/spkash-co-in%20AWS%20MobileHub.JPG)
