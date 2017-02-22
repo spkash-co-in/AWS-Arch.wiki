@@ -155,10 +155,27 @@ Sending  notifications to better match mobile user needs forms a significant pie
 4. SMS / Email also
 
 ### SNS Topic 
+Reach millions of subscribers in a scalable manner. Use 3 simple steps to fan out your messages to millions of subscribers. Let SNS do the heavy-lifting. 
+
+Step 1. Create a topic
+`CreateTopicRequest'
+Step 2. Create one or many subscriptions
+`SubscrubeRequest(ARN)`
+Step 3. Publish to topic
+`PublishRequest`
 
 ![SNS Topic](https://github.com/spkash-co-in/AWS-Arch/blob/master/SNS-Topicpulbish.JPG)
 
 ### SNS Direct
+Target individual mobile devices using the Direct publish mode in SNS.
+
+Step 1. Create a platform app
+`CreatePlatformApplicationRequest`
+Step 2 Create and endpoint with the token provided by platform for specific device
+`CreatePlatformEndpointRequest`
+Step 3. Publish to your endpoint
+`PublishRequest`
+
 
 ![SNS Direct](https://github.com/spkash-co-in/AWS-Arch/blob/master/SNS-Directpulbish.JPG)
 
